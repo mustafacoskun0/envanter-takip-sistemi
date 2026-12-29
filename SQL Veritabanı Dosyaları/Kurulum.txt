@@ -1,0 +1,1 @@
+Tüm SQL dosyalarını sırasıyla çalıştırıp veri tabanını kurabilirsiniz.

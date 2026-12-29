@@ -1,0 +1,3 @@
+Eğer çalıştırılacak bilgisayarda SQL ve Visual Studio Uygulamaları yüklü ise önce SQL Veritabanı Dosyaları klasörüne girip 1'den başlayarak sırayla hepsini çalıştırın. Sonrasında GaziAtölye klasöründeki GaziAtolyeApp.sln'e çift tıklayıp programı kullanabilirsiniz.
+
+Eğer exe tarzında çalıştırmak istiyorsanız Program Çalıştırma dosyasındaki exe'yi çalıştırın (SQL olmadan çalışmaz)
